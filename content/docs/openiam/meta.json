@@ -1,7 +1,0 @@
-{
-  "title": "OpenIAM",
-  "description": "OpenRealm 统一身份与访问管理平台",
-  "icon": "KeyRound",
-  "root": true,
-  "pages": ["index", "account", "console", "unconfirmed"]
-}
