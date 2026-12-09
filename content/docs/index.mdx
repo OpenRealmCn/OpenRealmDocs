@@ -1,17 +1,41 @@
 ---
-title: Hello World
-description: Your first document
+title: OpenRealm 介绍
+description: OpenRealm 是什么，以及这个文档站为什么按项目分目录。
+icon: BookOpen
 ---
 
-import { RocketIcon } from 'lucide-react';
+OpenRealm 的文档按项目分开。这一页说明组织本身，以及目录为什么这样排。项目里的操作说明写在各自的集合里。
 
-export const frontmatter = { icon: <RocketIcon /> };
+## 目前能确认的事
 
-Welcome to the docs! You can start writing documents in `/content/docs`.
+2026 年 12 月 9 日，能对上公开页面的项目只有 [OpenIAM](/docs/openiam)。它的产品站点是 [iam.openrealm.cn](https://iam.openrealm.cn)。站点标题是「OpenIAM - OpenRealm 统一身份与访问管理平台」，登录页副标题是「OpenRealm 统一身份与访问管理平台」。
 
-## What is Next?
+登录页上的系统公告写明了它和 OpenRealm 的关系，原文是：
+
+> 目前该站处于Beta测试阶段,不是最终成品展示,有意见可以投稿到QQ群101357168
+>
+> 该平台是OpenRealm 统一身份与访问管理平台,简称OpenIAM
+>
+> 所有在使用任何OpenRealm的服务的用户
+>
+> 请注册一个账户,后期大部分的账户注册包括登录可能都需要使用此系统校验
+
+据此可以确定三件事：OpenIAM 是 OpenRealm 的统一身份与访问管理平台，而且仍在 Beta；使用 OpenRealm 服务的人被要求在这里注册账户；以后其他 OpenRealm 服务的注册和登录，可能会改由 OpenIAM 校验。公告没有列出那些服务的名字。
+
+## 文档怎么分
+
+首页列出每个项目的文档集合。一个项目一份目录，不合成一本手册。现在只有 OpenIAM。
+
+首页顶栏有「介绍」和「OpenIAM」。进入文档之后，侧边栏用「介绍」回到这一页；OpenIAM 的页面收在它自己的目录里，目前是概览、登录与注册、控制台，以及尚未确认的部分。
 
 <Cards>
-  <Card title="Learn more about Next.js" href="https://nextjs.org/docs" />
-  <Card title="Learn more about Fumadocs" href="https://fumadocs.dev" />
+  <Card title="OpenIAM" href="/docs/openiam">
+    统一身份与访问管理平台。文档站里目前唯一的项目集合。
+  </Card>
 </Cards>
+
+## 还没有写进来的
+
+没有第二个已确认的项目，所以首页不会预留空集合。组织若有别的产品，要等有公开页面或仓库可以核对之后再加目录。
+
+`openrealm.cn` 这次没有当作资料来源。访问该域名时证书主机名对不上，页面没有打开。OpenRealm 除了 OpenIAM 之外还有哪些服务、由谁维护，公告和登录页都没有写。
