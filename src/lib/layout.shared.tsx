@@ -1,22 +1,22 @@
-import type { BaseLayoutProps } from 'fumadocs-ui/layouts/shared';
-import { appName, gitConfig } from './shared';
+import type { BaseLayoutProps } from "fumadocs-ui/layouts/shared";
+import { appName, gitConfig } from "./shared";
 
 const introLink = {
-  text: '介绍',
-  url: '/docs',
-  active: 'url',
+  text: "介绍",
+  url: "/docs",
+  active: "url",
 } as const;
 
-export const navLinks: BaseLayoutProps['links'] = [
+export const navLinks: BaseLayoutProps["links"] = [
   introLink,
   {
-    text: 'OpenIAM',
-    url: '/docs/openiam',
-    active: 'nested-url',
+    text: "OpenIAM",
+    url: "/docs/openiam",
+    active: "nested-url",
   },
 ];
 
-export const docsNavLinks: BaseLayoutProps['links'] = [introLink];
+export const docsNavLinks: BaseLayoutProps["links"] = [introLink];
 
 export function baseOptions(): BaseLayoutProps {
   return {
