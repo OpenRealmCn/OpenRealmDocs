@@ -1,17 +1,33 @@
 ---
-title: Hello World
-description: Your first document
+title: 总文档
+description: OpenRealm（开放领域）总文档。本站展示各个项目的文档。
+icon: BookOpen
 ---
 
-import { RocketIcon } from 'lucide-react';
+本站为 OpenRealm 总文档，展示 OpenRealm 各个项目的文档。
 
-export const frontmatter = { icon: <RocketIcon /> };
+## 名称
 
-Welcome to the docs! You can start writing documents in `/content/docs`.
+OpenRealm 的中文名为「开放领域」。
 
-## What is Next?
+## 用途
+
+总文档按项目分集。每一项目的说明独立成册，不与其他项目混编。首页列出已收录的项目，并链至相应文档。
+
+## 已收录项目
+
+目前收录的项目为 [OpenIAM](/docs/openiam)。OpenIAM 是统一身份与访问管理平台，产品地址为 [iam.openrealm.cn](https://iam.openrealm.cn)。
 
 <Cards>
-  <Card title="Learn more about Next.js" href="https://nextjs.org/docs" />
-  <Card title="Learn more about Fumadocs" href="https://fumadocs.dev" />
+  <Card title="OpenIAM" href="/docs/openiam">
+    统一身份与访问管理平台。
+  </Card>
 </Cards>
+
+## 编排
+
+首页顶栏设有「总文档」与「OpenIAM」。进入文档后，侧栏中的「总文档」返回本页；OpenIAM 的条目收于该项目目录之内，依次为概览、登录与注册、控制台、记载范围。
+
+## 增补
+
+除 OpenIAM 外，暂无其他已确认项目。后续项目于资料可以核对之后，再行增补。
